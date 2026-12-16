@@ -1,0 +1,28 @@
+[package]
+name = "binary-linux"
+version = "0.1.0"
+edition = "2024"
+description = "Binary Linux host daemon and configurator for Android dock, widgets, and secondary display"
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0"
+base64 = "0.23"
+dirs = "6.0"
+eframe = "0.31"
+egui = "0.31"
+gtk = "0.18"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+qrcode = { version = "0.14", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha1 = "0.10"
+sysinfo = "0.33"
+tokio = { version = "1.54", features = ["full"] }
+tokio-util = "0.7"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt"] }
+tray-icon = "0.25"
+uuid = { version = "1.29", features = ["v4"] }
+walkdir = "2.5"
+zbus = "5.19"

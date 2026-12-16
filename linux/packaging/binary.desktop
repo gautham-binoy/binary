@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Binary Host
+GenericName=Android Deck & Secondary Screen
+Comment=Turn your Android phone into a Linux app dock, widget display, and secondary screen
+Exec=binary-linux
+Icon=preferences-desktop-display
+Terminal=false
+Categories=Utility;System;
+StartupNotify=true
+StartupWMClass=binary-linux
+Keywords=android;dock;widgets;display;mirror;usb;binary;
